@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHUCA 개인정보처리방침 · Privacy Policy</title>
+<meta name="description" content="CHUCA(츄카) iOS 앱의 개인정보처리방침입니다. 앱은 개인정보를 수집하지 않으며 사진·영상·소리는 기기 안에서만 처리됩니다. 한국어와 English로 제공됩니다.">
+<link rel="icon" href="assets/chuca-icon.png">
+<link rel="apple-touch-icon" href="assets/chuca-icon.png">
+<script>document.documentElement.dataset.lang = /[?&]lang=en/.test(location.search) ? 'en' : 'ko';</script>
+<noscript><style>.en{display:none!important}</style></noscript>
+<style>
+  :root{
+    --pink:#F0185C;
+    --pink-deep:#C40B48;
+    --pink-soft:#FFE4EC;
+    --cream:#FFF6EC;
+    --paper:#FFFCF8;
+    --ink:#241021;
+    --muted:#6E5C66;
+    --line:#F1DCE3;
+    --radius:22px;
+    --shadow:0 18px 40px -28px rgba(120,20,60,.45);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(900px 460px at 82% -12%, #FFE7EF 0%, rgba(255,231,239,0) 62%),
+      radial-gradient(700px 420px at 6% 4%, #FFF0DC 0%, rgba(255,240,220,0) 60%),
+      var(--cream);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
+    line-height:1.7;
+    font-size:17px;
+    letter-spacing:-0.005em;
+    -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+  }
+  a{color:var(--pink-deep);text-decoration:none;border-bottom:1px solid rgba(196,11,72,.25);overflow-wrap:anywhere}
+  a:hover{border-bottom-color:var(--pink-deep)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 22px}
+
+  .topbar{padding-top:18px}
+  .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .bar img{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(196,11,72,.18))}
+  .bar .name{font-weight:800;font-size:19px}
+  .bar nav{margin-left:auto;display:flex;gap:16px;font-size:14.5px}
+  .bar nav a{border:0;color:var(--muted);font-weight:600}
+  .bar nav a:hover,.bar nav a[aria-current]{color:var(--pink-deep)}
+
+  header.head{padding:30px 0 6px}
+  .kicker{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--pink-deep);background:var(--pink-soft);border-radius:999px;padding:5px 12px}
+  h1{font-size:clamp(27px,4.6vw,38px);line-height:1.22;margin:14px 0 8px;letter-spacing:-0.03em;font-weight:850}
+  .eff{color:var(--muted);font-size:15px;margin:0}
+  .langswitch{display:inline-flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;margin:16px 0 0}
+  .langswitch button{
+    border:0;background:transparent;color:var(--muted);font:inherit;font-size:14px;font-weight:700;
+    padding:7px 16px;border-radius:999px;cursor:pointer;
+  }
+  .langswitch button[aria-pressed="true"]{background:var(--pink);color:#fff}
+
+  section.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px 24px;margin:20px 0;box-shadow:var(--shadow)}
+  section.card h2{font-size:19px;margin:0 0 10px;letter-spacing:-0.02em;font-weight:800}
+  section.card h2 .no{color:var(--pink-deep);margin-right:8px}
+  section.card p{margin:0 0 12px}
+  section.card p:last-child{margin-bottom:0}
+  section.card ul,section.card ol{margin:0 0 12px;padding-left:22px}
+  section.card li{margin:5px 0}
+  .summary{background:#FFF3F6;border:1px solid #FFD8E3}
+  .summary ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .summary li{position:relative;padding-left:22px;font-size:15.5px;line-height:1.6}
+  .summary li::before{content:"●";position:absolute;left:4px;top:0;color:var(--pink);font-size:9px;line-height:2.7}
+  .summary b{font-weight:750}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;background:#FFF0F4;border:1px solid #FFDCE6;border-radius:6px;padding:1px 6px}
+
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px;border:1px solid var(--line);margin:0 0 12px}
+  table{border-collapse:collapse;width:100%;min-width:560px;background:#fff;font-size:14.5px;line-height:1.55}
+  th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  thead th{background:#FFF2F6;font-size:13px;color:#6B3549;font-weight:800;white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+
+  .contactbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+  .contactbox dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0;font-size:15px}
+  .contactbox dt{color:var(--muted);font-weight:650;white-space:nowrap}
+  .contactbox dd{margin:0}
+
+  footer{padding:24px 0 46px;color:var(--muted);font-size:13.5px}
+  footer .frow{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+  footer .dot{opacity:.5}
+
+  html[data-lang="ko"] .en{display:none!important}
+  html[data-lang="en"] .ko{display:none!important}
+  @media (max-width:680px){
+    body{font-size:16.5px;line-height:1.72}
+    section.card{padding:22px 18px 20px;border-radius:18px}
+    .bar nav{width:100%;margin-left:0;padding-top:6px}
+    .contactbox dl{grid-template-columns:1fr;gap:0}
+    .contactbox dd{margin-bottom:8px}
+    .table-scroll{overflow:visible;border:0;border-radius:0}
+    table{min-width:0;background:transparent;font-size:15px}
+    thead{display:none}
+    tbody tr{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 14px;margin-bottom:10px}
+    td{display:block;border:0;padding:4px 0}
+    td + td{border-top:1px dashed var(--line);padding-top:8px}
+    td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:#8A5A6B;margin-bottom:2px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="wrap topbar">
+  <div class="bar">
+    <img src="assets/chuca-icon.png" alt="CHUCA 로고">
+    <span class="name">CHUCA</span>
+    <nav>
+      <a href="index.html">지원</a>
+      <a href="privacy.html" aria-current="page">개인정보처리방침</a>
+      <a href="privacy.html?lang=en">English</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ===================== 한국어 ===================== -->
+<div class="wrap ko" id="ko">
+  <header class="head">
+    <span class="kicker">Privacy Policy</span>
+    <h1>CHUCA 개인정보처리방침</h1>
+    <p class="eff">시행일 2026년 12월 9일 · 최종 개정 2026년 12월 9일</p>
+    <div class="langswitch" role="group" aria-label="언어 선택">
+      <button type="button" data-setlang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-setlang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <section class="card summary">
+    <h2>한눈에 보기</h2>
+    <ul>
+      <li><b>수집하는 개인정보가 없습니다.</b> 회원가입도 로그인도 없고, 이용자를 식별하는 정보를 받지 않습니다.</li>
+      <li><b>사진·영상·소리는 기기 안에서만 처리됩니다.</b> CHUCA는 서버를 운영하지 않으며, 촬영물을 외부로 전송하지 않습니다.</li>
+      <li><b>광고·분석·추적이 없습니다.</b> 제3자 SDK, 광고 네트워크, 이용자 추적을 위한 어떤 도구도 넣지 않았습니다.</li>
+      <li><b>결제는 Apple이 처리합니다.</b> 개발자는 카드 정보 같은 결제 수단 정보를 받지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">1.</span>총칙</h2>
+    <p>CHUCA(이하 “앱”)는 이용자의 개인정보를 소중하게 생각하며, 「개인정보 보호법」 등 대한민국 관련 법령을 준수합니다. 이 방침은 앱이 어떤 정보를 처리하는지, 처리한 정보가 어디에 머무는지, 이용자가 어떤 권리를 가지는지 설명합니다.</p>
+    <ul>
+      <li>운영자: 김희섭 (개인 개발자, 대한민국)</li>
+      <li>대상 앱: CHUCA (iOS, 번들 ID <code>com.subdot.chuca</code>)</li>
+      <li>문의: <a href="mailto:heesup00@gmail.com">heesup00@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">2.</span>수집하는 개인정보 항목</h2>
+    <p>앱은 <b>개인정보를 수집하지 않습니다.</b> 수집 항목은 없으며, 수집한 정보를 보관하는 서버도 없습니다.</p>
+    <ul>
+      <li><b>촬영한 사진·영상, 녹음한 소리</b> — 이용자의 기기 안에서만 생성·처리·저장됩니다. 앱은 이 파일을 외부로 전송하지 않습니다.</li>
+      <li><b>앱 설정값</b>(선택한 필터·톤·스티커 배치 등) — 기기 안에만 저장되며 외부로 나가지 않습니다.</li>
+      <li><b>이용자가 문의 메일을 보낸 경우</b> — 이메일 주소와 문의 내용, 이용자가 자발적으로 첨부한 파일을 응대 목적으로만 받습니다.</li>
+    </ul>
+    <p>앱은 이름·전화번호·주소·생년월일·위치·연락처·광고 식별자(IDFA)를 요구하거나 수집하지 않습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">3.</span>기기 권한과 사용 목적</h2>
+    <p>앱이 요청하는 권한은 아래 네 가지가 전부입니다. 각 권한은 해당 기능을 실제로 쓸 때만 요청하며, 허용하지 않아도 나머지 기능은 그대로 쓸 수 있습니다. 권한은 iOS <b>설정 &gt; CHUCA</b>에서 언제든 바꿀 수 있습니다.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>권한</th><th>사용 목적</th><th>허용하지 않을 때</th></tr></thead>
+        <tbody>
+          <tr><td data-label="권한"><b>카메라</b></td><td data-label="사용 목적">어안 렌즈 화면을 실시간으로 보여 주고 사진을 촬영합니다.</td><td data-label="허용하지 않을 때">촬영할 수 없습니다. 사진첩 사진을 불러와 꾸미는 기능은 쓸 수 있습니다.</td></tr>
+          <tr><td data-label="권한"><b>사진 — 보기</b></td><td data-label="사용 목적">앱 갤러리에서 이용자의 사진·영상을 보여 주고, 꾸밀 사진을 고르게 합니다.</td><td data-label="허용하지 않을 때">앱 갤러리와 사진 불러오기를 쓸 수 없습니다.</td></tr>
+          <tr><td data-label="권한"><b>사진 — 저장</b></td><td data-label="사용 목적">촬영한 사진과 CLIP 영상을 사진 앱의 ‘CHUCA’ 앨범에 저장합니다.</td><td data-label="허용하지 않을 때">사진 앱에 저장할 수 없습니다.</td></tr>
+          <tr><td data-label="권한"><b>마이크</b></td><td data-label="사용 목적">CLIP 영상을 녹화하는 동안(최대 15초) 현장음을 함께 녹음합니다.</td><td data-label="허용하지 않을 때">소리 없는 영상이 만들어집니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>카메라·사진·마이크로 얻은 내용은 기기 밖으로 나가지 않으며, 광고나 분석 목적으로 사용되지 않습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">4.</span>개인정보의 제3자 제공 및 처리위탁</h2>
+    <p>앱은 개인정보를 제3자에게 제공하지 않으며, 개인정보 처리를 외부에 위탁하지 않습니다. 앱에는 외부 SDK, 분석 도구, 광고 네트워크가 포함되어 있지 않습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">5.</span>광고, 쿠키 및 이용자 추적</h2>
+    <ul>
+      <li>앱은 맞춤형 광고를 표시하지 않으며 광고를 위한 식별자를 사용하지 않습니다.</li>
+      <li>앱은 이용자를 추적하지 않습니다(앱 추적 투명성(ATT) 권한을 요청하지 않습니다).</li>
+      <li>이 안내 웹페이지는 쿠키, 접속 기록 분석 도구, 추적 픽셀을 사용하지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">6.</span>개인정보의 보관 및 파기</h2>
+    <ul>
+      <li><b>기기 안의 사진·영상·설정</b> — 이용자의 기기에만 보관됩니다. 앱에서 삭제하거나 앱을 삭제하면 함께 삭제됩니다. 사진 앱의 ‘CHUCA’ 앨범에 저장한 사진·영상은 사진 앱에서 이용자가 직접 삭제합니다.</li>
+      <li><b>문의 메일</b> — 응대가 끝나면 지체 없이 파기합니다. 다만 관련 법령에서 보관을 요구하는 경우에는 해당 기간 동안 보관합니다.</li>
+      <li><b>서버 보관</b> — 앱은 서버를 운영하지 않으므로 개발자가 보관하는 촬영물은 없습니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">7.</span>결제</h2>
+    <p>앱의 구매와 결제는 Apple의 App Store를 통해 이루어집니다. 결제 수단 정보, 청구지 주소 등은 Apple이 처리하며 개발자는 이를 제공받거나 보관하지 않습니다. 환불은 Apple의 정책과 절차를 따릅니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">8.</span>이용자의 권리와 행사 방법</h2>
+    <ul>
+      <li><b>기기 안의 데이터</b> — 앱 또는 사진 앱에서 직접 열람·삭제할 수 있습니다.</li>
+      <li><b>권한 철회</b> — iOS <b>설정 &gt; CHUCA</b>에서 카메라·사진·마이크 권한을 언제든 끌 수 있습니다.</li>
+      <li><b>문의 메일 관련 권리</b> — 주소 <a href="mailto:heesup00@gmail.com">heesup00@gmail.com</a>으로 열람·정정·삭제를 요청할 수 있으며, 요청을 받으면 본인 확인 후 지체 없이 처리합니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">9.</span>아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 포함해 누구의 개인정보도 수집하지 않습니다. 앱에는 계정, 프로필, 채팅, 게시물, 팔로우 같은 기능이 없습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">10.</span>개인정보의 국외 이전</h2>
+    <p>앱은 서버를 운영하지 않고 개인정보를 수집하지 않으므로, 개인정보를 국외로 이전하지 않습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">11.</span>방침의 변경</h2>
+    <p>법령이나 앱 기능이 바뀌어 이 방침을 고칠 때에는 이 페이지에 변경 내용과 시행일을 게시합니다. 이용자에게 중요한 변경은 앱 업데이트 안내 또는 이 페이지를 통해 알립니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">12.</span>문의처</h2>
+    <p>개인정보 처리에 관해 궁금한 점이나 요청이 있으시면 아래로 연락해 주세요.</p>
+    <div class="contactbox">
+      <dl>
+        <dt>개인정보 보호책임자</dt><dd>김희섭</dd>
+        <dt>이메일</dt><dd><a href="mailto:heesup00@gmail.com">heesup00@gmail.com</a></dd>
+        <dt>운영자</dt><dd>김희섭 (개인 개발자, 대한민국)</dd>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== English ===================== -->
+<div class="wrap en" id="en">
+  <header class="head">
+    <span class="kicker">Privacy Policy</span>
+    <h1>CHUCA Privacy Policy</h1>
+    <p class="eff">Effective December 9, 2026 · Last updated December 9, 2026</p>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-setlang="ko" aria-pressed="false">한국어</button>
+      <button type="button" data-setlang="en" aria-pressed="true">English</button>
+    </div>
+  </header>
+
+  <section class="card summary">
+    <h2>At a glance</h2>
+    <ul>
+      <li><b>We collect no personal data.</b> There is no sign-up and no login, and we do not receive any information that identifies you.</li>
+      <li><b>Your photos, videos and audio stay on your device.</b> CHUCA runs no server and never uploads what you capture.</li>
+      <li><b>No ads, no analytics, no tracking.</b> The app contains no third-party SDKs, ad networks or tracking tools.</li>
+      <li><b>Apple handles payments.</b> We never receive your card details or other payment information.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">1.</span>About this policy</h2>
+    <p>CHUCA (“the app”) respects your privacy and complies with the Personal Information Protection Act of the Republic of Korea and other applicable laws. This policy explains what the app processes, where that information stays, and what rights you have.</p>
+    <ul>
+      <li>Operator: Heesup Kim (individual developer, Republic of Korea)</li>
+      <li>App: CHUCA (iOS, bundle ID <code>com.subdot.chuca</code>)</li>
+      <li>Contact: <a href="mailto:heesup00@gmail.com">heesup00@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">2.</span>Information we collect</h2>
+    <p>The app <b>does not collect personal data.</b> There is nothing to collect, and there is no server that stores it.</p>
+    <ul>
+      <li><b>Photos, videos and recorded audio</b> — created, processed and stored only on your device. The app never sends these files anywhere.</li>
+      <li><b>App settings</b> (selected filter, tone, sticker layout, etc.) — stored only on your device.</li>
+      <li><b>If you email us</b> — your email address, your message and any file you choose to attach, used only to answer you.</li>
+    </ul>
+    <p>The app does not ask for or collect your name, phone number, address, date of birth, location, contacts or advertising identifier (IDFA).</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">3.</span>Device permissions and why we ask</h2>
+    <p>These are the only four permissions the app requests. Each is requested when you first use the feature that needs it, and refusing one leaves the rest of the app usable. You can change them at any time in iOS <b>Settings &gt; CHUCA</b>.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Permission</th><th>Why it is used</th><th>If you don't allow it</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Permission"><b>Camera</b></td><td data-label="Why it is used">To show the live fisheye preview and take photos.</td><td data-label="If you don't allow it">You cannot take photos. Editing photos from your library still works.</td></tr>
+          <tr><td data-label="Permission"><b>Photos — read</b></td><td data-label="Why it is used">To show your photos and videos in the in-app gallery and let you pick a photo to decorate.</td><td data-label="If you don't allow it">The in-app gallery and photo import are unavailable.</td></tr>
+          <tr><td data-label="Permission"><b>Photos — add</b></td><td data-label="Why it is used">To save your photos and CHUCA CLIP videos to the “CHUCA” album in your photo library.</td><td data-label="If you don't allow it">Nothing can be saved to your photo library.</td></tr>
+          <tr><td data-label="Permission"><b>Microphone</b></td><td data-label="Why it is used">To record ambient sound while you record a CLIP (up to 15 seconds).</td><td data-label="If you don't allow it">CLIPs are recorded without sound.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Anything obtained through these permissions stays on your device and is never used for advertising or analytics.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">4.</span>Sharing with third parties</h2>
+    <p>We do not provide personal data to third parties and do not outsource any processing. The app contains no third-party SDKs, analytics tools or ad networks.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">5.</span>Advertising, cookies and tracking</h2>
+    <ul>
+      <li>The app shows no personalized ads and uses no advertising identifier.</li>
+      <li>The app does not track you across apps or websites, and does not request App Tracking Transparency permission.</li>
+      <li>This informational website uses no cookies, no visitor analytics and no tracking pixels.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">6.</span>Retention and deletion</h2>
+    <ul>
+      <li><b>Photos, videos and settings on your device</b> — kept only on your device. Deleting them in the app, or deleting the app, deletes them. Photos and videos saved to the “CHUCA” album are deleted by you in the Photos app.</li>
+      <li><b>Support emails</b> — deleted without delay once your inquiry is resolved, except where the law requires a retention period.</li>
+      <li><b>Servers</b> — the app runs no server, so we hold no copies of what you capture.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">7.</span>Purchases and payment</h2>
+    <p>Purchases and payments are handled by Apple through the App Store. Payment details and billing addresses are processed by Apple; we do not receive or store them. Refunds follow Apple's policies and procedures.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">8.</span>Your rights</h2>
+    <ul>
+      <li><b>Data on your device</b> — view or delete it directly in the app or the Photos app.</li>
+      <li><b>Permissions</b> — revoke camera, photo or microphone access at any time in iOS <b>Settings &gt; CHUCA</b>.</li>
+      <li><b>Support emails</b> — request access, correction or deletion at <a href="mailto:heesup00@gmail.com">heesup00@gmail.com</a>. After verifying your identity we will act without delay.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">9.</span>Children's privacy</h2>
+    <p>The app collects no personal data from anyone, including children under 14. It has no accounts, profiles, chat, posts or following features.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">10.</span>International transfers</h2>
+    <p>Because the app collects no personal data and runs no server, no personal data is transferred outside your country.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">11.</span>Changes to this policy</h2>
+    <p>If this policy changes because of new features or legal requirements, we will post the change and its effective date on this page. Material changes will also be announced in the app's update notes.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">12.</span>Contact</h2>
+    <div class="contactbox">
+      <dl>
+        <dt>Privacy officer</dt><dd>Heesup Kim</dd>
+        <dt>Email</dt><dd><a href="mailto:heesup00@gmail.com">heesup00@gmail.com</a></dd>
+        <dt>Operator</dt><dd>Heesup Kim (individual developer, Republic of Korea)</dd>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <footer>
+    <div class="frow">
+      <span>© 2026 김희섭 / Heesup Kim — CHUCA</span>
+      <span class="dot">·</span>
+      <a href="index.html">지원 / Support</a>
+      <span class="dot">·</span>
+      <a href="mailto:heesup00@gmail.com">heesup00@gmail.com</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-setlang]');
+  function setLang(lang){
+    document.documentElement.dataset.lang = lang;
+    document.documentElement.lang = lang;
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.setlang === lang)); });
+    if (history.replaceState) {
+      var url = location.pathname + (lang === 'en' ? '?lang=en' : '');
+      history.replaceState(null, '', url);
+    }
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.setlang); }); });
+  setLang(document.documentElement.dataset.lang === 'en' ? 'en' : 'ko');
+})();
+</script>
+
+</body>
+</html>
