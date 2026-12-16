@@ -187,6 +187,9 @@ html[data-lang="ko"] .en,html[data-lang="ko"] .ja{display:none!important}
 html[data-lang="en"] .ko,html[data-lang="en"] .ja{display:none!important}
 html[data-lang="ja"] .ko,html[data-lang="ja"] .en{display:none!important}
 
+/* 일본어는 띄어쓰기가 없어 keep-all이면 문장이 끊기지 않고 좁은 화면에서 넘칩니다. */
+html[lang="ja"] body{word-break:normal}
+
 @media (max-width:680px){
   body{font-size:16.5px;line-height:1.72}
   header.hero{grid-template-columns:1fr;gap:6px;padding-top:18px;text-align:left}
