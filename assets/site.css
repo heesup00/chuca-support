@@ -59,6 +59,8 @@ h1{font-size:clamp(30px,5.2vw,44px);line-height:1.18;margin:14px 0 10px;letter-s
 h1 span{color:var(--pink-deep)}
 .lead{margin:0;color:var(--muted);font-size:17px;max-width:44ch}
 .lead strong{color:var(--ink);font-weight:700}
+/* 일본어는 한 글자가 1em 폭이라 ch 기준(44ch≈22자)이면 줄이 너무 짧아집니다. */
+html[lang="ja"] .lead{max-width:34em}
 
 /* 문서형 페이지(개인정보·特商法)의 머리 */
 header.head{padding:30px 0 6px}
