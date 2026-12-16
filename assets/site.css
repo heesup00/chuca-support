@@ -187,8 +187,9 @@ html[data-lang="ko"] .en,html[data-lang="ko"] .ja{display:none!important}
 html[data-lang="en"] .ko,html[data-lang="en"] .ja{display:none!important}
 html[data-lang="ja"] .ko,html[data-lang="ja"] .en{display:none!important}
 
-/* 일본어는 띄어쓰기가 없어 keep-all이면 문장이 끊기지 않고 좁은 화면에서 넘칩니다. */
-html[lang="ja"] body{word-break:normal}
+/* 일본어는 띄어쓰기가 없어 keep-all이면 문장이 끊기지 않고 좁은 화면에서 넘칩니다.
+   line-break:strict — 작은 가나·장음기호가 줄 첫머리에 오지 않게 합니다. */
+html[lang="ja"] body{word-break:normal;line-break:strict}
 
 @media (max-width:680px){
   body{font-size:16.5px;line-height:1.72}
