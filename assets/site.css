@@ -1,5 +1,5 @@
-/* CHUCA 지원·개인정보 페이지 공용 스타일
-   — 다섯 페이지(index.html · privacy.html · en/index.html · ja/index.html · ja/tokushoho.html)가 함께 씁니다.
+/* CHUCA 支援·개인정보 페이지 공용 스타일
+   — 여섯 파일(index.html · privacy.html · en/index.html · ja/index.html · ja/tokushoho.html · zh-hant/index.html)이 함께 씁니다.
    — 외부 폰트·라이브러리 요청은 없습니다. 색·간격을 고칠 때는 이 파일 한 곳만 고치면 전체에 반영됩니다. */
 
 :root{
@@ -23,7 +23,7 @@ body{
     radial-gradient(700px 420px at 6% 4%, #FFF0DC 0%, rgba(255,240,220,0) 60%),
     var(--cream);
   color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans KR","Noto Sans JP","Noto Sans CJK KR","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Hiragino Sans","Hiragino Kaku Gothic ProN","PingFang TC","Noto Sans TC","Microsoft JhengHei","Noto Sans KR","Noto Sans JP","Noto Sans CJK KR","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
   line-height:1.7;
   font-size:17px;
   letter-spacing:-0.005em;
@@ -61,6 +61,8 @@ h1 span{color:var(--pink-deep)}
 .lead strong{color:var(--ink);font-weight:700}
 /* 일본어는 한 글자가 1em 폭이라 ch 기준(44ch≈22자)이면 줄이 너무 짧아집니다. */
 html[lang="ja"] .lead{max-width:34em}
+/* 번체 중국어도 한 글자가 1em 폭이라 같은 기준을 씁니다. */
+html[lang="zh-Hant"] .lead{max-width:34em}
 
 /* 문서형 페이지(개인정보·特商法)의 머리 */
 header.head{padding:30px 0 6px}
@@ -183,13 +185,16 @@ footer .frow{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
 footer .dot{opacity:.5}
 
 /* ── 언어별 표시 전환 (privacy.html) ─────────────────── */
-html[data-lang="ko"] .en,html[data-lang="ko"] .ja{display:none!important}
-html[data-lang="en"] .ko,html[data-lang="en"] .ja{display:none!important}
-html[data-lang="ja"] .ko,html[data-lang="ja"] .en{display:none!important}
+html[data-lang="ko"] .en,html[data-lang="ko"] .ja,html[data-lang="ko"] .zh{display:none!important}
+html[data-lang="en"] .ko,html[data-lang="en"] .ja,html[data-lang="en"] .zh{display:none!important}
+html[data-lang="ja"] .ko,html[data-lang="ja"] .en,html[data-lang="ja"] .zh{display:none!important}
+html[data-lang="zh-hant"] .ko,html[data-lang="zh-hant"] .en,html[data-lang="zh-hant"] .ja{display:none!important}
 
 /* 일본어는 띄어쓰기가 없어 keep-all이면 문장이 끊기지 않고 좁은 화면에서 넘칩니다.
    line-break:strict — 작은 가나·장음기호가 줄 첫머리에 오지 않게 합니다. */
 html[lang="ja"] body{word-break:normal;line-break:strict}
+/* 번체 중국어도 띄어쓰기 없이 이어 쓰므로 같은 줄바꿈 규칙을 씁니다. */
+html[lang="zh-Hant"] body{word-break:normal;line-break:strict}
 
 @media (max-width:680px){
   body{font-size:16.5px;line-height:1.72}

@@ -3,21 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CHUCA 개인정보처리방침 · Privacy Policy · プライバシーポリシー</title>
-<meta name="description" content="CHUCA(츄카) iOS 앱의 개인정보처리방침입니다. 앱은 개인정보를 수집하지 않으며 사진·영상·소리는 기기 안에서만 처리됩니다. 한국어·English·日本語로 제공됩니다.">
+<title>CHUCA 개인정보처리방침 · Privacy Policy · プライバシーポリシー · 隱私權政策</title>
+<meta name="description" content="CHUCA(츄카) iOS 앱의 개인정보처리방침입니다. 앱은 개인정보를 수집하지 않으며 사진·영상·소리는 기기 안에서만 처리됩니다. 한국어·English·日本語·繁體中文로 제공됩니다.">
 <link rel="icon" href="assets/chuca-icon.png">
 <link rel="apple-touch-icon" href="assets/chuca-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=20261216">
+<link rel="stylesheet" href="assets/site.css?v=20261225">
 <script>
 (function(){
-  var m = /[?&]lang=(ko|en|ja)/.exec(location.search);
-  var lang = m ? m[1] : (navigator.language || 'en').slice(0,2).toLowerCase();
-  if (lang !== 'ko' && lang !== 'en' && lang !== 'ja') lang = 'en';
+  function norm(s){
+    s = String(s || '').toLowerCase();
+    if (s === 'ko' || s.indexOf('ko-') === 0) return 'ko';
+    if (s === 'en' || s.indexOf('en-') === 0) return 'en';
+    if (s === 'ja' || s.indexOf('ja-') === 0) return 'ja';
+    if (s === 'zh-tw' || s === 'zh-hk' || s === 'zh-mo' || s.indexOf('zh-hant') === 0) return 'zh-hant';
+    return '';
+  }
+  var m = /[?&]lang=([^&]+)/.exec(location.search);
+  var lang = (m && norm(decodeURIComponent(m[1]))) || norm(navigator.language) || 'en';
   document.documentElement.dataset.lang = lang;
-  document.documentElement.lang = lang;
+  document.documentElement.lang = lang === 'zh-hant' ? 'zh-Hant' : lang;
 })();
 </script>
-<noscript><style>.en,.ja{display:none!important}</style></noscript>
+<noscript><style>.en,.ja,.zh{display:none!important}</style></noscript>
 </head>
 <body>
 
@@ -26,8 +33,8 @@
     <img src="assets/chuca-icon.png" alt="CHUCA 로고">
     <span class="name">CHUCA</span>
     <nav>
-      <a href="index.html"><span class="ko">지원</span><span class="en">Support</span><span class="ja">サポート</span></a>
-      <a href="privacy.html" aria-current="page"><span class="ko">개인정보처리방침</span><span class="en">Privacy Policy</span><span class="ja">プライバシーポリシー</span></a>
+      <a href="index.html"><span class="ko">지원</span><span class="en">Support</span><span class="ja">サポート</span><span class="zh">支援</span></a>
+      <a href="privacy.html" aria-current="page"><span class="ko">개인정보처리방침</span><span class="en">Privacy Policy</span><span class="ja">プライバシーポリシー</span><span class="zh">隱私權政策</span></a>
       <a href="ja/tokushoho.html" class="ja" lang="ja">特定商取引法</a>
     </nav>
   </div>
@@ -38,11 +45,12 @@
   <header class="head">
     <span class="kicker">Privacy Policy</span>
     <h1>CHUCA 개인정보처리방침</h1>
-    <p class="eff">시행일 2026년 12월 9일 · 최종 개정 2026년 12월 16일</p>
+    <p class="eff">시행일 2026년 12월 9일 · 최종 개정 2026년 12월 25일</p>
     <div class="langswitch" role="group" aria-label="언어 선택">
       <button type="button" data-setlang="ko" aria-pressed="true">한국어</button>
       <button type="button" data-setlang="en" aria-pressed="false">English</button>
       <button type="button" data-setlang="ja" aria-pressed="false" lang="ja">日本語</button>
+      <button type="button" data-setlang="zh-hant" aria-pressed="false" lang="zh-Hant">繁體中文</button>
     </div>
   </header>
 
@@ -165,11 +173,12 @@
   <header class="head">
     <span class="kicker">Privacy Policy</span>
     <h1>CHUCA Privacy Policy</h1>
-    <p class="eff">Effective December 9, 2026 · Last updated December 16, 2026</p>
+    <p class="eff">Effective December 9, 2026 · Last updated December 25, 2026</p>
     <div class="langswitch" role="group" aria-label="Language">
       <button type="button" data-setlang="ko" aria-pressed="false" lang="ko">한국어</button>
       <button type="button" data-setlang="en" aria-pressed="true">English</button>
       <button type="button" data-setlang="ja" aria-pressed="false" lang="ja">日本語</button>
+      <button type="button" data-setlang="zh-hant" aria-pressed="false" lang="zh-Hant">繁體中文</button>
     </div>
   </header>
 
@@ -291,11 +300,12 @@
   <header class="head">
     <span class="kicker">Privacy Policy</span>
     <h1>CHUCA プライバシーポリシー</h1>
-    <p class="eff">制定日 2026年12月9日 · 最終改定 2026年12月16日</p>
+    <p class="eff">制定日 2026年12月9日 · 最終改定 2026年12月25日</p>
     <div class="langswitch" role="group" aria-label="言語">
       <button type="button" data-setlang="ko" aria-pressed="false" lang="ko">한국어</button>
       <button type="button" data-setlang="en" aria-pressed="false" lang="en">English</button>
       <button type="button" data-setlang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-setlang="zh-hant" aria-pressed="false" lang="zh-Hant">繁體中文</button>
     </div>
   </header>
 
@@ -413,12 +423,140 @@
   </section>
 </div>
 
+<!-- ===================== 繁體中文 ===================== -->
+<div class="wrap zh" id="zh">
+  <header class="head">
+    <span class="kicker">Privacy Policy</span>
+    <h1>CHUCA 隱私權政策</h1>
+    <p class="eff">生效日 2026 年 12 月 9 日 · 最後修訂 2026 年 12 月 25 日</p>
+    <div class="langswitch" role="group" aria-label="語言">
+      <button type="button" data-setlang="ko" aria-pressed="false" lang="ko">한국어</button>
+      <button type="button" data-setlang="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" data-setlang="ja" aria-pressed="false" lang="ja">日本語</button>
+      <button type="button" data-setlang="zh-hant" aria-pressed="true" lang="zh-Hant">繁體中文</button>
+    </div>
+  </header>
+
+  <section class="card summary">
+    <h2>重點摘要</h2>
+    <ul>
+      <li><b>不收集任何個人資料。</b>沒有註冊、沒有登入，也不接收任何可辨識你的資料。</li>
+      <li><b>相片、影片與聲音只在裝置上處理。</b>CHUCA 不營運伺服器，也不會將拍攝內容傳送到外部。</li>
+      <li><b>沒有廣告、沒有分析、沒有追蹤。</b>App 內不含第三方 SDK、廣告聯播網或任何追蹤工具。</li>
+      <li><b>付款由 Apple 處理。</b>只有在 App 內購買商品時才會與 Apple 的 App Store 通訊，開發者不會取得付款資料。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">1.</span>總則</h2>
+    <p>CHUCA（以下稱「本 App」）重視你的個人資料，並遵守韓國《個人資訊保護法》等相關法令。本政策說明本 App 處理哪些資料、這些資料留在哪裡，以及你擁有哪些權利。</p>
+    <ul>
+      <li>營運者：Heesup Kim（個人開發者，韓國）</li>
+      <li>對象 App：CHUCA（iOS，Bundle ID <code>com.subdot.chuca</code>）</li>
+      <li>聯絡：<a href="mailto:subdot.chuca@gmail.com">subdot.chuca@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">2.</span>收集的個人資料項目</h2>
+    <p>本 App <b>不收集個人資料。</b>沒有任何收集項目，也沒有保存這些資料的伺服器。</p>
+    <ul>
+      <li><b>拍攝的相片・影片、錄下的聲音</b> — 只在你的裝置上產生、處理與儲存。本 App 不會將這些檔案傳送到外部。</li>
+      <li><b>App 設定值</b>（選擇的鏡頭・色調・貼紙配置等）— 只儲存在裝置上，不會外流。</li>
+      <li><b>當你寄送詢問郵件時</b> — 電子郵件地址、詢問內容，以及你自願附上的檔案，只用於回覆你的問題。</li>
+    </ul>
+    <p>本 App 不會要求或收集姓名、電話號碼、地址、出生日期、位置、聯絡人資訊或廣告識別碼（IDFA）。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">3.</span>裝置權限與使用目的</h2>
+    <p>本 App 要求的權限只有以下四種。每項權限只在實際使用該功能時才會要求；不允許其中一項，其他功能仍可照常使用。權限隨時可以在 iOS <b>設定 &gt; CHUCA</b> 變更。</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>權限</th><th>使用目的</th><th>不允許時</th></tr></thead>
+        <tbody>
+          <tr><td data-label="權限"><b>相機</b></td><td data-label="使用目的">即時顯示魚眼鏡頭畫面並拍攝相片。</td><td data-label="不允許時">無法拍攝。從相簿匯入相片來裝飾的功能仍可使用。</td></tr>
+          <tr><td data-label="權限"><b>照片 — 讀取</b></td><td data-label="使用目的">在 App 相簿裡顯示你的相片・影片，並讓你選擇要裝飾的相片。</td><td data-label="不允許時">無法使用 App 相簿和相片匯入。</td></tr>
+          <tr><td data-label="權限"><b>照片 — 加入</b></td><td data-label="使用目的">把拍下的相片和 CLIP 影片存到「照片」App 的「CHUCA」相簿。</td><td data-label="不允許時">無法存到「照片」App。</td></tr>
+          <tr><td data-label="權限"><b>麥克風</b></td><td data-label="使用目的">錄製 CLIP 影片（最長 15 秒）時一併錄下現場聲音。</td><td data-label="不允許時">會拍成沒有聲音的影片。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>透過相機、照片、麥克風取得的內容不會離開裝置，也不會用於廣告或分析。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">4.</span>個人資料的第三人提供及委外處理</h2>
+    <p>本 App 不會將個人資料提供給第三人，也不會委外處理個人資料。本 App 不含外部 SDK、分析工具或廣告聯播網。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">5.</span>廣告、Cookie 與使用者追蹤</h2>
+    <ul>
+      <li>本 App 不顯示個人化廣告，也不使用廣告識別碼。</li>
+      <li>本 App 不追蹤使用者（不會要求 App 追蹤透明度（ATT）權限）。</li>
+      <li>這個說明網頁不使用 Cookie、流量分析工具或追蹤像素。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">6.</span>個人資料的保存與銷毀</h2>
+    <ul>
+      <li><b>裝置內的相片・影片・設定</b> — 只保存在你的裝置上。在 App 中刪除或刪除 App 時會一併刪除。儲存在「照片」App「CHUCA」相簿的相片・影片，由你在「照片」App 中自行刪除。</li>
+      <li><b>詢問郵件</b> — 回覆結束後會立即銷毀。但相關法令要求保存時，會於規定期間內保存。</li>
+      <li><b>伺服器保存</b> — 本 App 不營運伺服器，因此開發者不會保有任何拍攝內容。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">7.</span>付款</h2>
+    <p>本 App 的購買與付款透過 Apple 的 App Store 進行。付款方式資料、帳單地址等由 Apple 處理，開發者不會收到或保存。退款依 Apple 的政策與程序辦理。</p>
+    <p>進行 App 內購買與恢復購買時，本 App 會與 Apple 的 App Store 伺服器通訊。透過此通訊不會將個人資料傳給開發者，開發者也不會取得付款資料。本 App 沒有自行營運的伺服器。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">8.</span>使用者的權利與行使方式</h2>
+    <ul>
+      <li><b>裝置內的資料</b> — 可直接在 App 或「照片」App 中查看、刪除。</li>
+      <li><b>撤銷權限</b> — 隨時可以在 iOS <b>設定 &gt; CHUCA</b> 關閉相機・照片・麥克風權限。</li>
+      <li><b>詢問郵件相關權利</b> — 可寄信到 <a href="mailto:subdot.chuca@gmail.com">subdot.chuca@gmail.com</a> 請求查詢、更正或刪除；收到請求後，經確認身分會立即處理。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">9.</span>兒童的個人資料</h2>
+    <p>本 App 不收集任何人（包括未滿 14 歲兒童）的個人資料。App 內沒有帳號、個人檔案、聊天、貼文、追蹤等功能。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">10.</span>個人資料的跨境傳輸</h2>
+    <p>本 App 不營運伺服器且不收集個人資料，因此不會將個人資料傳送到國外。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">11.</span>本政策的變更</h2>
+    <p>因法令或 App 功能變更而修訂本政策時，會在本頁面公告變更內容與生效日。對使用者重要的變更，也會透過 App 更新說明或本頁面通知。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">12.</span>聯絡方式</h2>
+    <p>對個人資料處理有任何疑問或請求，請透過以下方式聯絡。</p>
+    <div class="contactbox">
+      <dl>
+        <dt>個人資料保護負責人</dt><dd>Heesup Kim</dd>
+        <dt>電子郵件</dt><dd><a href="mailto:subdot.chuca@gmail.com">subdot.chuca@gmail.com</a></dd>
+        <dt>營運者</dt><dd>Heesup Kim（個人開發者，韓國）</dd>
+      </dl>
+    </div>
+  </section>
+</div>
+
 <div class="wrap">
   <footer>
     <div class="frow">
-      <span>© 2026 <span class="ko">김희섭</span><span class="en">Heesup Kim</span><span class="ja">Heesup Kim（キム・ヒソプ）</span> — CHUCA</span>
+      <span>© 2026 <span class="ko">김희섭</span><span class="en">Heesup Kim</span><span class="ja">Heesup Kim（キム・ヒソプ）</span><span class="zh">Heesup Kim</span> — CHUCA</span>
       <span class="dot">·</span>
-      <a href="index.html"><span class="ko">지원</span><span class="en">Support</span><span class="ja">サポート</span></a>
+      <a href="index.html"><span class="ko">지원</span><span class="en">Support</span><span class="ja">サポート</span><span class="zh">支援</span></a>
       <span class="dot">·</span>
       <a href="mailto:subdot.chuca@gmail.com">subdot.chuca@gmail.com</a>
       <span class="dot ja">·</span>
@@ -432,7 +570,7 @@
   var buttons = document.querySelectorAll('[data-setlang]');
   function setLang(lang){
     document.documentElement.dataset.lang = lang;
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === 'zh-hant' ? 'zh-Hant' : lang;
     buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.setlang === lang)); });
     if (history.replaceState) {
       var url = location.pathname + (lang === 'ko' ? '' : '?lang=' + lang);
@@ -441,7 +579,7 @@
   }
   buttons.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.setlang); }); });
   var current = document.documentElement.dataset.lang;
-  setLang(current === 'en' || current === 'ja' ? current : 'ko');
+  setLang(current === 'en' || current === 'ja' || current === 'zh-hant' ? current : 'ko');
 })();
 </script>
 
