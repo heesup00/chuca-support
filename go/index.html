@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CHUCA — ダウンロード</title>
+<meta name="description" content="CHUCA のダウンロードページ。iPhone は App Store、Android は Google Play へ。">
+<meta name="theme-color" content="#150A10">
+<link rel="icon" href="../assets/chuca-icon.png">
+<link rel="apple-touch-icon" href="../assets/chuca-icon.png">
+<style>
+:root{
+  --plum:#150A10;
+  --pink:#F81E73;
+  --pink-hi:#FF5C9B;
+  --cream:#FFF3E2;
+  --dim:rgba(255,243,226,.7);
+  --line:rgba(255,243,226,.24);
+  --soft:rgba(255,243,226,.07);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;
+  background:radial-gradient(560px 420px at 50% -6%,rgba(248,30,115,.30) 0%,rgba(248,30,115,0) 64%),var(--plum);
+  color:var(--cream);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Maru Gothic ProN","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Apple SD Gothic Neo","Pretendard","Malgun Gothic","PingFang TC","Noto Sans JP","Noto Sans KR","Noto Sans TC","Noto Sans CJK JP","Noto Sans CJK KR","Noto Sans CJK TC","Microsoft JhengHei","Helvetica Neue",Arial,sans-serif;
+  font-size:16px;line-height:1.65;letter-spacing:-.005em;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;overflow-wrap:break-word;
+}
+html[lang="ja"] body,html[lang="zh-Hant"] body{word-break:normal;line-break:strict}
+a{color:inherit}
+img{display:block}
+
+.hub{flex:1;width:100%;max-width:420px;margin:0 auto;padding:46px 24px 8px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.brand{display:flex;flex-direction:column;align-items:center}
+.logo{width:150px;height:auto;filter:drop-shadow(0 14px 26px rgba(248,30,115,.38))}
+.kicker{margin:10px 0 0;font-size:11px;font-weight:800;letter-spacing:.3em;color:var(--pink-hi)}
+
+.view{width:100%;display:flex;flex-direction:column;align-items:center;margin-top:22px}
+.view[hidden]{display:none}
+
+h1{margin:14px 0 0;font-size:clamp(26px,7vw,31px);line-height:1.25;font-weight:800;letter-spacing:-.02em;color:var(--cream)}
+.lead{margin:10px 0 0;font-size:15px;line-height:1.7;color:var(--dim);max-width:29em}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--soft);font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--cream)}
+.pill::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pink);margin-right:8px;vertical-align:1px}
+
+.buttons{display:grid;gap:12px;width:100%;margin-top:24px}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:52px;padding:0 18px;border-radius:999px;background:var(--pink);color:#fff;font-size:15.5px;font-weight:800;text-decoration:none;box-shadow:0 14px 28px -14px rgba(248,30,115,.9);transition:transform .12s ease,background .15s ease;-webkit-tap-highlight-color:transparent}
+.btn:hover{background:#e61565}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.btn.is-off{background:var(--soft);color:var(--dim);border:1px solid var(--line);box-shadow:none;pointer-events:none}
+.btn.is-off .ico{opacity:.45}
+.btn .ico{flex:none}
+
+.status{margin:16px 0 0;font-size:13.5px;font-weight:700;color:var(--pink-hi)}
+.hint{margin:8px 0 0;font-size:13px;color:var(--dim)}
+
+.qr{margin:30px 0 0;display:flex;flex-direction:column;align-items:center;gap:8px}
+.qr img{width:148px;height:148px;border-radius:18px;box-shadow:0 12px 26px -16px rgba(0,0,0,.6)}
+.qr figcaption{font-size:12.5px;color:var(--dim)}
+
+.foot{width:100%;max-width:420px;margin:0 auto;padding:34px 24px 36px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.support{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 24px;border-radius:999px;border:1px solid var(--line);color:var(--cream);font-size:14px;font-weight:700;text-decoration:none;transition:border-color .15s ease}
+.support:hover{border-color:var(--pink)}
+.fine{margin:0;font-size:12px;color:var(--dim)}
+.fine a{text-decoration:none;border-bottom:1px solid rgba(255,243,226,.28)}
+.fine .sep{margin:0 6px;opacity:.5}
+.noscript{margin:0 0 20px;text-align:center;color:var(--dim);font-size:14px}
+
+/* PC는 세로 가운데 정렬(높이가 넉넉할 때만), 모바일은 위에서부터 */
+@media (min-width:700px) and (min-height:760px){.hub{justify-content:center}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<main class="hub">
+  <header class="brand">
+    <img class="logo" src="../assets/chuca-logo.png" alt="CHUCA" width="360" height="360">
+    <p class="kicker">GET CLOSER</p>
+  </header>
+
+  <!-- 出荷前（LAUNCH.ios=false）・iOS 端末 -->
+  <section class="view" id="view-soon" hidden>
+    <span class="pill" data-i18n="iosSoonPill">App Store ・ まもなく配信</span>
+    <h1 data-i18n="soonTitle">まもなく配信</h1>
+    <p class="lead" data-i18n="soonLead">CHUCA はまもなく App Store に登場します。配信が始まったら、このページからすぐにダウンロードできます。</p>
+  </section>
+
+  <!-- 出荷前（LAUNCH.android=false）・Android 端末 -->
+  <section class="view" id="view-android-soon" hidden>
+    <span class="pill" data-i18n="playSoonPill">Google Play ・ 準備中</span>
+    <h1 data-i18n="androidSoonTitle">Android版 準備中</h1>
+    <p class="lead" data-i18n="androidSoonLead">Android版はただいま準備中です。準備ができ次第、このページからダウンロードできるようになります。</p>
+  </section>
+
+  <!-- 出荷後・スマホ（自動で移動＋手動ボタン常時表示） -->
+  <section class="view" id="view-mobile" hidden>
+    <h1 data-i18n="downloadTitle">CHUCA をダウンロード</h1>
+    <p class="status" id="redirect-status" hidden></p>
+    <p class="hint" id="redirect-hint" hidden data-i18n="redirectHint">自動で開かないときは、下のボタンを押してください。</p>
+    <div class="buttons">
+      <a class="btn" id="mobile-btn" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11M7.8 10.8 12 15l4.2-4.2M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="lbl" data-i18n="iosBtn">App Store でダウンロード</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- PC・その他 -->
+  <section class="view" id="view-desktop" hidden>
+    <h1 data-i18n="downloadTitle">CHUCA をダウンロード</h1>
+    <p class="lead" data-i18n="desktopLead">iPhone は App Store、Android は Google Play から。</p>
+    <div class="buttons">
+      <a class="btn" id="btn-ios" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11M7.8 10.8 12 15l4.2-4.2M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="lbl" data-i18n="iosBtn">App Store でダウンロード</span>
+      </a>
+      <a class="btn" id="btn-play" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11M7.8 10.8 12 15l4.2-4.2M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="lbl" data-i18n="playBtn">Google Play で入手</span>
+      </a>
+    </div>
+    <figure class="qr">
+      <img src="../assets/qr/web_default.svg" alt="QR code" data-i18n-alt="qrAlt" width="148" height="148">
+      <figcaption data-i18n="qrCaption">スマホで読み取る</figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="support" id="link-support" href="../ja/index.html" data-i18n="supportLink">サポートページ</a>
+  <p class="fine"><a id="link-privacy" href="../privacy.html?lang=ja" data-i18n="privacyLink">プライバシーポリシー</a><span class="sep">·</span>© 2026 Heesup Kim (CHUCA)</p>
+</footer>
+
+<noscript><p class="noscript">JavaScript を有効にしてご覧ください。</p></noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ════════════════════════════════════════════════════════════════════
+     출시 당일 바꾸는 곳 — 아래 두 줄만 수정합니다.
+       ① PT     : App Store Connect → 앱 분석 → 캠페인 링크를 1회 만들어 받은
+                  제공업체 토큰(pt)으로 'PT_PLACEHOLDER'를 교체.
+                  (PT_PLACEHOLDER 인 동안에는 pt 파라미터를 붙이지 않고,
+                   두 플랫폼 모두 자동 이동하지 않습니다 — 수동 버튼은 그대로 표시.)
+       ② LAUNCH : 출시가 확인되면 해당 플랫폼을 true 로 변경.
+                  날짜로 자동 전환되지 않습니다 — 리젝으로 일정이 밀려도 어긋나지 않음.
+     ════════════════════════════════════════════════════════════════════ */
+  var PT = 'PT_PLACEHOLDER'; // ← ASC 캠페인 링크에서 받은 실제 pt 값으로 교체 (예: '1234567890')
+  var LAUNCH = { ios: false, android: false }; // ← iOS 출시 확인 후 ios: true / Android 준비되면 android: true (날짜 자동 전환 없음)
+
+  /* 스토어 주소 — 고정 (iOS 는 국가 경로 없이) */
+  var IOS_APP_URL = 'https://apps.apple.com/app/id6835760686';
+  var PLAY_APP_URL = 'https://play.google.com/store/apps/details?id=com.subdot.chuca';
+
+  /* 캠페인 화이트리스트 (0원 오가닉안 · 채널 단위)
+     — 주소의 c 값은 여기 있는 키만 그대로 쓰고, 없거나 이상하면 web_default 로 폴백(오픈 리다이렉트 방지).
+     — iOS 는 ct=c 그대로 / Android 는 아래 UTM 조합. */
+  var CAMPAIGNS = {
+    web_default: { source: 'web',       medium: 'web',            campaign: 'web_default', content: 'hub' },
+    jp1_tt_bio:  { source: 'tiktok',    medium: 'organic_social', campaign: 'jp1_launch',  content: 'bio' },
+    jp1_ig_bio:  { source: 'instagram', medium: 'organic_social', campaign: 'jp1_launch',  content: 'bio' },
+    jp1_x_bio:   { source: 'x',         medium: 'organic_social', campaign: 'jp1_launch',  content: 'bio' },
+    jp1_yt_bio:  { source: 'youtube',   medium: 'organic_social', campaign: 'jp1_launch',  content: 'bio' },
+    jp1_line:    { source: 'line',      medium: 'organic_social', campaign: 'jp1_launch',  content: 'bio' },
+    jp1_qr:      { source: 'qr',        medium: 'qr',             campaign: 'jp1_launch',  content: 'qr' },
+    kr1_ig_bio:  { source: 'instagram', medium: 'organic_social', campaign: 'kr1_launch',  content: 'bio' },
+    kr1_tt_bio:  { source: 'tiktok',    medium: 'organic_social', campaign: 'kr1_launch',  content: 'bio' },
+    en1_tt_bio:  { source: 'tiktok',    medium: 'organic_social', campaign: 'en1_launch',  content: 'bio' },
+    en1_ig_bio:  { source: 'instagram', medium: 'organic_social', campaign: 'en1_launch',  content: 'bio' },
+    tw1_ig_bio:  { source: 'instagram', medium: 'organic_social', campaign: 'tw1_launch',  content: 'bio' },
+    tw1_tt_bio:  { source: 'tiktok',    medium: 'organic_social', campaign: 'tw1_launch',  content: 'bio' }
+  };
+
+  /* 문구 4개 언어 (자동 선택 — ja / ko / zh-Hant / en) */
+  var TEXT = {
+    ja: {
+      docTitle: 'CHUCA — ダウンロード',
+      soonTitle: 'まもなく配信',
+      soonLead: 'CHUCA はまもなく App Store に登場します。配信が始まったら、このページからすぐにダウンロードできます。',
+      iosSoonPill: 'App Store ・ まもなく配信',
+      androidSoonTitle: 'Android版 準備中',
+      androidSoonLead: 'Android版はただいま準備中です。準備ができ次第、このページからダウンロードできるようになります。',
+      playSoonPill: 'Google Play ・ 準備中',
+      downloadTitle: 'CHUCA をダウンロード',
+      desktopLead: 'iPhone は App Store、Android は Google Play から。',
+      iosBtn: 'App Store でダウンロード',
+      playBtn: 'Google Play で入手',
+      redirectingIos: 'App Store を開いています…',
+      redirectingPlay: 'Google Play を開いています…',
+      redirectHint: '自動で開かないときは、下のボタンを押してください。',
+      qrAlt: 'CHUCA ダウンロードページの QR コード',
+      qrCaption: 'スマホで読み取る',
+      supportLink: 'サポートページ',
+      privacyLink: 'プライバシーポリシー'
+    },
+    ko: {
+      docTitle: 'CHUCA — 다운로드',
+      soonTitle: '출시 예정',
+      soonLead: 'CHUCA가 곧 App Store에 출시돼요. 출시가 시작되면 이 페이지에서 바로 다운로드할 수 있어요.',
+      iosSoonPill: 'App Store · 출시 예정',
+      androidSoonTitle: 'Android 준비 중',
+      androidSoonLead: 'Android 버전은 지금 준비 중이에요. 준비가 끝나면 이 페이지에서 다운로드할 수 있어요.',
+      playSoonPill: 'Google Play · 준비 중',
+      downloadTitle: 'CHUCA 다운로드',
+      desktopLead: 'iPhone은 App Store, Android는 Google Play에서.',
+      iosBtn: 'App Store에서 다운로드',
+      playBtn: 'Google Play에서 받기',
+      redirectingIos: 'App Store로 이동하고 있어요…',
+      redirectingPlay: 'Google Play로 이동하고 있어요…',
+      redirectHint: '자동으로 열리지 않으면 아래 버튼을 눌러 주세요.',
+      qrAlt: 'CHUCA 다운로드 페이지 QR 코드',
+      qrCaption: '휴대폰으로 스캔하기',
+      supportLink: '지원 페이지',
+      privacyLink: '개인정보처리방침'
+    },
+    'zh-hant': {
+      docTitle: 'CHUCA — 下載',
+      soonTitle: '即將推出',
+      soonLead: 'CHUCA 即將在 App Store 上架。推出後，就能從這個頁面直接下載。',
+      iosSoonPill: 'App Store · 即將推出',
+      androidSoonTitle: 'Android 版準備中',
+      androidSoonLead: 'Android 版正在準備中。完成後即可從這個頁面下載。',
+      playSoonPill: 'Google Play · 準備中',
+      downloadTitle: '下載 CHUCA',
+      desktopLead: 'iPhone 請到 App Store，Android 請到 Google Play。',
+      iosBtn: '在 App Store 下載',
+      playBtn: '在 Google Play 取得',
+      redirectingIos: '正在前往 App Store…',
+      redirectingPlay: '正在前往 Google Play…',
+      redirectHint: '若沒有自動開啟，請按下方按鈕。',
+      qrAlt: 'CHUCA 下載頁面的 QR 碼',
+      qrCaption: '用手機掃描',
+      supportLink: '支援頁面',
+      privacyLink: '隱私權政策'
+    },
+    en: {
+      docTitle: 'CHUCA — Download',
+      soonTitle: 'Coming soon',
+      soonLead: 'CHUCA is coming soon to the App Store. As soon as it’s live, you can download it right here.',
+      iosSoonPill: 'App Store · Coming soon',
+      androidSoonTitle: 'Android coming soon',
+      androidSoonLead: 'The Android version is being prepared. You’ll be able to download it from this page once it’s ready.',
+      playSoonPill: 'Google Play · Coming soon',
+      downloadTitle: 'Download CHUCA',
+      desktopLead: 'Get CHUCA on the App Store for iPhone and on Google Play for Android.',
+      iosBtn: 'Download on the App Store',
+      playBtn: 'Get it on Google Play',
+      redirectingIos: 'Opening the App Store…',
+      redirectingPlay: 'Opening Google Play…',
+      redirectHint: 'If nothing happens, tap the button below.',
+      qrAlt: 'QR code for the CHUCA download page',
+      qrCaption: 'Scan with your phone',
+      supportLink: 'Support page',
+      privacyLink: 'Privacy Policy'
+    }
+  };
+
+  var LANGS = {
+    ja:         { htmlLang: 'ja',      support: '../ja/index.html',      privacy: '../privacy.html?lang=ja' },
+    ko:         { htmlLang: 'ko',      support: '../index.html',         privacy: '../privacy.html' },
+    'zh-hant':  { htmlLang: 'zh-Hant', support: '../zh-hant/index.html', privacy: '../privacy.html?lang=zh-hant' },
+    en:         { htmlLang: 'en',      support: '../en/index.html',      privacy: '../privacy.html?lang=en' }
+  };
+
+  function $(id) { return document.getElementById(id); }
+
+  /* 기기 판별: iPhone·iPod·iPad 또는 Macintosh UA + 터치포인트>1 (iPadOS) → iOS, Android → android, 그 밖 → desktop */
+  function detectPlatform() {
+    var ua = navigator.userAgent || '';
+    var touch = navigator.maxTouchPoints || 0;
+    if (/iPhone|iPod|iPad/.test(ua)) return 'ios';
+    if (/Macintosh/.test(ua) && touch > 1) return 'ios';
+    if (/Android/i.test(ua)) return 'android';
+    return 'desktop';
+  }
+
+  /* 문구 언어: navigator.languages 순서로 지원 언어(ja/ko/zh-Hant/en)를 찾고, 없으면 en */
+  function detectLang() {
+    var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < list.length; i++) {
+      var l = String(list[i] || '').toLowerCase();
+      if (l === 'zh-tw' || l === 'zh-hk' || l === 'zh-mo' || l.indexOf('zh-hant') === 0) return 'zh-hant';
+      if (l.indexOf('ja') === 0) return 'ja';
+      if (l.indexOf('ko') === 0) return 'ko';
+      if (l.indexOf('en') === 0) return 'en';
+      /* zh-CN · zh-Hans 등 번체 외 중국어는 건너뛰고 다음 언어를 봅니다 */
+    }
+    return 'en';
+  }
+
+  /* c 값: 화이트리스트에 있을 때만 사용, 없거나 이상하면 web_default */
+  function getCampaign() {
+    var c = '';
+    try { c = new URLSearchParams(location.search).get('c') || ''; } catch (e) {}
+    return Object.prototype.hasOwnProperty.call(CAMPAIGNS, c) ? c : 'web_default';
+  }
+
+  function applyLang(lang) {
+    var t = TEXT[lang], l = LANGS[lang];
+    document.documentElement.lang = l.htmlLang;
+    document.title = t.docTitle;
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) {
+      var k = nodes[i].getAttribute('data-i18n');
+      if (t[k]) nodes[i].textContent = t[k];
+    }
+    var alts = document.querySelectorAll('[data-i18n-alt]');
+    for (var j = 0; j < alts.length; j++) {
+      var ka = alts[j].getAttribute('data-i18n-alt');
+      if (t[ka]) alts[j].setAttribute('alt', t[ka]);
+    }
+    $('link-support').setAttribute('href', l.support);
+    $('link-privacy').setAttribute('href', l.privacy);
+  }
+
+  var lang = detectLang();
+  var platform = detectPlatform();
+  var c = getCampaign();
+  var t = TEXT[lang];
+
+  var ua = navigator.userAgent || '';
+  var lineInApp = /\bLine\//i.test(ua); // LINE 인앱 브라우저 [추정: openExternalBrowser=1]
+  var ptReady = PT !== '' && PT !== 'PT_PLACEHOLDER';
+
+  function buildIosUrl() {
+    var q = [];
+    if (ptReady) q.push('pt=' + encodeURIComponent(PT));
+    q.push('ct=' + encodeURIComponent(c));
+    q.push('mt=8');
+    if (lineInApp) q.push('openExternalBrowser=1');
+    return IOS_APP_URL + '?' + q.join('&');
+  }
+
+  function buildPlayUrl() {
+    var k = CAMPAIGNS[c];
+    var u = PLAY_APP_URL +
+      '&utm_source=' + encodeURIComponent(k.source) +
+      '&utm_medium=' + encodeURIComponent(k.medium) +
+      '&utm_campaign=' + encodeURIComponent(k.campaign) +
+      '&utm_content=' + encodeURIComponent(k.content);
+    if (lineInApp) u += '&openExternalBrowser=1';
+    return u;
+  }
+
+  var iosHref = buildIosUrl();
+  var playHref = buildPlayUrl();
+
+  applyLang(lang);
+
+  function show(id) {
+    var views = document.querySelectorAll('.view');
+    for (var i = 0; i < views.length; i++) views[i].hidden = (views[i].id !== id);
+  }
+
+  function setBtn(btn, label, href, offLabel) {
+    var lbl = btn.querySelector('.lbl');
+    if (href) {
+      btn.setAttribute('href', href);
+      btn.classList.remove('is-off');
+      btn.removeAttribute('aria-disabled');
+      lbl.textContent = label;
+    } else {
+      btn.removeAttribute('href');
+      btn.classList.add('is-off');
+      btn.setAttribute('aria-disabled', 'true');
+      lbl.textContent = offLabel;
+    }
+  }
+
+  function go(url) {
+    setTimeout(function () { try { location.replace(url); } catch (e) {} }, 60);
+  }
+
+  if (platform === 'ios') {
+    if (!LAUNCH.ios) {
+      show('view-soon');
+    } else {
+      show('view-mobile');
+      setBtn($('mobile-btn'), t.iosBtn, iosHref);
+      if (ptReady) { /* LAUNCH.ios && PT 설정 완료일 때만 자동 이동 */
+        $('redirect-status').textContent = t.redirectingIos;
+        $('redirect-status').hidden = false;
+        $('redirect-hint').hidden = false;
+        go(iosHref);
+      }
+    }
+  } else if (platform === 'android') {
+    if (!LAUNCH.android) {
+      show('view-android-soon');
+    } else {
+      show('view-mobile');
+      setBtn($('mobile-btn'), t.playBtn, playHref);
+      if (ptReady) { /* 자동 이동은 두 플랫폼 모두 LAUNCH=true + PT 설정을 모두 만족할 때만 */
+        $('redirect-status').textContent = t.redirectingPlay;
+        $('redirect-status').hidden = false;
+        $('redirect-hint').hidden = false;
+        go(playHref);
+      }
+    }
+  } else {
+    show('view-desktop');
+    setBtn($('btn-ios'), t.iosBtn, LAUNCH.ios ? iosHref : '', t.iosSoonPill);
+    setBtn($('btn-play'), t.playBtn, LAUNCH.android ? playHref : '', t.playSoonPill);
+  }
+})();
+</script>
+</body>
+</html>
